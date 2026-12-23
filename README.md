@@ -45,6 +45,8 @@ The **Keyless SSL/TLS Termination & HSM Key Custody** market is estimated at **$
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
+- [Star History](#star-history)
+- [Support](#support)
 
 ---
 
@@ -125,6 +127,25 @@ Star the repo ⭐ if you find it useful!
 - **HashiCorp Vault dev mode is never for production**: `vault server -dev` runs entirely in memory, initializes and unseals itself with a single key, serves plain HTTP, and prints a known root token to the console. Never set `tls_disable = true` on a listener anything reaches.
 
 ---
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Keyless-SSL-TLS-Termination&type=date&legend=top-left)](https://star-history.com/#ishandutta2007/Awesome-Keyless-SSL-TLS-Termination&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it for your own use
+- 📢 **Sharing** it with your network
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support helps keep this list updated and maintained. Thank you! 🙏
 
 ---
 
