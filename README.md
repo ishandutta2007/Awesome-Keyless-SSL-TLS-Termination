@@ -68,7 +68,7 @@ The **Keyless SSL/TLS Termination & HSM Key Custody** market is estimated at **$
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Cloudflare gokeyless](https://github.com/cloudflare/gokeyless)** | [![GitHub Repo stars](https://img.shields.io/github/stars/cloudflare/gokeyless?style=social&color=white)](https://github.com/cloudflare/gokeyless/stargazers) | Open-source key server for Cloudflare Keyless SSL—runs on your infra, holds private keys in memory (read on boot from `/etc/keyless/keys/`), signs TLS handshakes for Cloudflare's edge. Config: `/etc/keyless/gokeyless.yaml` with hostname, Zone ID, auth credential (API Token recommended with `Zone > SSL and Certificates > Edit` permission; Origin CA API key deprecated Sept 30, 2026). Connectivity: public DNS (port 2407) or Cloudflare Tunnel (private IP via `cloudflared`). Key distribution: keys read into memory on boot—use Salt/Puppet or mount `/etc/keyless/keys` to network location. Best for Cloudflare customers wanting official open-source key server—accepting operational ownership. |
 | **[keyless_tls](https://github.com/gosuda/keyless_tls)** | [![GitHub Repo stars](https://img.shields.io/github/stars/gosuda/keyless_tls?style=social&color=white)](https://github.com/gosuda/keyless_tls/stargazers) | Keyless TLS in Go—tunnel app handles TLS handshake + traffic encryption/decryption; only `CertificateVerify` signature delegated to remote signer. Transport: HTTPS + JSON with **mandatory mTLS**. SDK: `keyless.AttachToHTTPServer` attaches remote signer as `crypto.Signer`; tunnel app keeps only public cert chain, never private key. Advanced: `NewRemoteSigner` + `NewServerTLSConfig` for manual config; supports **Encrypted ClientHello (ECH)**—tunnel app holds ECH private key, remote signer still only signs `CertificateVerify`. Best for Go developers wanting generic keyless TLS—not Cloudflare-specific. |
@@ -83,7 +83,7 @@ The **Keyless SSL/TLS Termination & HSM Key Custody** market is estimated at **$
 | **[openbao](https://github.com/openbao/openbao)** | [![GitHub Repo stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers) | **Open-source fork of HashiCorp Vault** (community-driven, MPL-2.0)—full secrets management, PKI, transit encryption, KMS. Supports HSM seals (PKCS#11), Cloud KMS, and remote signing. Verified with `hsmgate`. Best for teams wanting a fully open-source Vault alternative with active community governance. |
 | **[softHSM2](https://github.com/opendnssec/SoftHSMv2)** | [![GitHub Repo stars](https://img.shields.io/github/stars/opendnssec/SoftHSMv2?style=social&color=white)](https://github.com/opendnssec/SoftHSMv2/stargazers) | **Software HSM implementation (PKCS#11)**—emulates HSM functionality using a local cryptographic store (SQLite/file). Used for development/testing against PKCS#11 interfaces. Not for production key custody. Best for dev/test environments needing PKCS#11 interface without hardware HSM. |
 
-> **Sorting**: By GitHub stars (descending). Star badges link to each repo's stargazers page. Data as of December 2026.
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page. Data as of December 2026.
 
 ---
 
